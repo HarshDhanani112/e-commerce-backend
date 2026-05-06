@@ -76,7 +76,7 @@ Ecommerce-Application/
 ### 1️⃣ Clone Repository
 
 ```bash id="k3m9yt"
-git clone https://github.com/sahilSakariya81/e-commerce-backend
+git clone https://github.com/HarshDhanani112/e-commerce-backend.git
 
 ```
 
@@ -178,7 +178,7 @@ Use:
 
 ## 👨‍💻 Author
 
-Sahil Sakariya
+Harsh Dhanani
 
 ---
 
